@@ -1,0 +1,22 @@
+.timer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    .time{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        h1{
+            font-size: 5rem;
+            margin: 0;
+        }
+    }
+
+    .timer-controls{
+        font-size: 1.65rem;
+    }
+}

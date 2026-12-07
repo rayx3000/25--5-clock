@@ -1,9 +1,21 @@
 import React from 'react'
-import './Timer.css'
+import './Timer.scss'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faPause, faPlay, faRotate } from '@fortawesome/free-solid-svg-icons';
 
 const Timer = () => {
   return (
-    <div>Timer</div>
+    <div className="timer">
+      <div className="time">
+        <h3>Session Time</h3>
+        <h1>25:00</h1>
+      </div>
+      <div className="timer-controls">
+        <FontAwesomeIcon icon={faPause} />
+        <FontAwesomeIcon icon={faPlay} />
+        <FontAwesomeIcon icon={faRotate} />
+      </div>
+    </div>
   )
 }
 

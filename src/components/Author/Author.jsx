@@ -1,9 +1,11 @@
 import React from 'react'
-import './Author.css'
+import './Author.scss'
 
 const Author = () => {
   return (
-    <div>Author</div>
+    <div className="author">
+      <p>Author: John Doe</p>
+    </div>
   )
 }
 

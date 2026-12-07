@@ -1,0 +1,19 @@
+.control{
+    display: flex;
+    align-items: center;
+    gap: 30vw;
+
+    .control-item{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        display: flex;
+        flex-direction: column;
+
+        .control-item-status{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+    }
+}

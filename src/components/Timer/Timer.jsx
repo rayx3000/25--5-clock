@@ -11,9 +11,9 @@ const Timer = () => {
         <h1>25:00</h1>
       </div>
       <div className="timer-controls">
-        <FontAwesomeIcon icon={faPause} />
-        <FontAwesomeIcon icon={faPlay} />
-        <FontAwesomeIcon icon={faRotate} />
+        <FontAwesomeIcon className="control-icon" icon={faPause} />
+        <FontAwesomeIcon className="control-icon" icon={faPlay} />
+        <FontAwesomeIcon className="control-icon" icon={faRotate} />
       </div>
     </div>
   )

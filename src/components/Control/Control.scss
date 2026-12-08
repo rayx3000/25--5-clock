@@ -1,7 +1,7 @@
 .control{
     display: flex;
     align-items: center;
-    gap: 30vw;
+    gap: 10vw;
 
     .control-item{
         display: flex;
@@ -9,11 +9,44 @@
         gap: 10px;
         display: flex;
         flex-direction: column;
+        padding: 12px 30px;
+        width: 200px;
+        border: 1px solid #202020;
+        border-radius: 10px;
+        margin: 0;
+        background: #bd5fe8;
+        background: radial-gradient(circle, rgba(189, 95, 232, 0.9) 0%, rgba(126, 71, 237, 0.75) 100%);
+
+        h3{
+            text-align: center;
+            font-family: "Rock 3D", system-ui;
+            font-size: 1.5rem;
+        }
 
         .control-item-status{
             display: flex;
             align-items: center;
             gap: 10px;
+            margin-top: -50px;
+
+            h2{
+                font-size: 2.5rem;
+                font-family: "Delius Swash Caps", cursive;
+            }
+
+            .control-item-icon{
+                color: #202020;
+                cursor: pointer;
+                font-size: 1.5rem;
+                
+                &:hover{
+                    color: pink;
+                }
+
+                &:active{
+                    color: rgb(255, 0, 255);
+                }
+            }
         }
     }
 }

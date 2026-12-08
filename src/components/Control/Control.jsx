@@ -9,17 +9,17 @@ const Control = () => {
         <div className="control-item">
             <h3>Break Length</h3>
             <div className="control-item-status">
-              <FontAwesomeIcon icon={faArrowUp} />
+              <FontAwesomeIcon className="control-item-icon" icon={faArrowUp} />
               <h2>5</h2>
-              <FontAwesomeIcon icon={faArrowDown} />
+              <FontAwesomeIcon className="control-item-icon" icon={faArrowDown} />
             </div>
         </div>
         <div className="control-item">
           <h3>Session Length</h3>
           <div className="control-item-status">
-            <FontAwesomeIcon icon={faArrowUp} />
+            <FontAwesomeIcon className="control-item-icon" icon={faArrowUp} />
             <h2>25</h2>
-            <FontAwesomeIcon icon={faArrowDown} />
+            <FontAwesomeIcon className="control-item-icon" icon={faArrowDown} />
           </div>
         </div>
     </div>

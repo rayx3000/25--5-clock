@@ -9,18 +9,19 @@
         gap: 10px;
         display: flex;
         flex-direction: column;
-        padding: 12px 30px;
+        padding: 5px 8px;
         width: 200px;
         border: 1px solid #202020;
-        border-radius: 10px;
+        border-radius: 50%;
         margin: 0;
         background: #bd5fe8;
         background: radial-gradient(circle, rgba(189, 95, 232, 0.9) 0%, rgba(126, 71, 237, 0.75) 100%);
 
         h3{
             text-align: center;
-            font-family: "Rock 3D", system-ui;
             font-size: 1.5rem;
+            font-family: "Story Script", sans-serif;
+            color: #202020;
         }
 
         .control-item-status{
@@ -30,8 +31,8 @@
             margin-top: -50px;
 
             h2{
-                font-size: 2.5rem;
-                font-family: "Delius Swash Caps", cursive;
+                font-size: 3.5rem;
+                font-family: "Comforter Brush", cursive;
             }
 
             .control-item-icon{
@@ -45,6 +46,10 @@
 
                 &:active{
                     color: rgb(255, 0, 255);
+                }
+
+                &:focus{
+                    outline: none;
                 }
             }
         }

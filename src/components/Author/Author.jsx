@@ -4,7 +4,7 @@ import './Author.scss'
 const Author = () => {
   return (
     <div className="author">
-      <p>Author: John Doe</p>
+      <p>Author: Rayx</p>
     </div>
   )
 }

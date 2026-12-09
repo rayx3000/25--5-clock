@@ -55,3 +55,35 @@
         }
     }
 }
+
+@media(max-width: 768px){
+    .control{
+        gap: 20px;
+
+        .control-item{
+            width: 38vw;
+        }
+    }
+}
+
+@media(max-width: 480px){
+    .control{
+        gap: 5px;
+
+        .control-item{
+            width: 40vw;
+            
+            h3{
+                font-size: 0.88rem;
+            }
+
+            h2{
+                font-size: 1.5rem;
+            }
+
+            .control-item-icon{
+                font-size: 1rem;
+            }
+        }
+    }
+}
